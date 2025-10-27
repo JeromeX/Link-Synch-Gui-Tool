@@ -1,6 +1,12 @@
 # Link-Synch-Gui-Tool
 Link Synch GUI tool. Creates soft and hard links and synchronises folders of your choice.
 
+Minimum requirements:
+
+Windows 10 or Windows 11
+Administrator rights
+Architecture: x86 (32-bit) and/or x64 (64-bit)
+
 <img width="656" height="538" alt="2025-10-25 22_55_39-Link   Sync GUI © 2025 by Malte Speck" src="https://github.com/user-attachments/assets/dbc38d09-daaa-4c7c-bc1d-be8d31a8dcab" />
 <img width="656" height="538" alt="2025-10-25 22_55_30-Link   Sync GUI © 2025 by Malte Speck" src="https://github.com/user-attachments/assets/6054411b-0738-4beb-88e1-9e7e087a8d25" />
 <img width="656" height="538" alt="2025-10-25 22_55_25-Link   Sync GUI © 2025 by Malte Speck" src="https://github.com/user-attachments/assets/6326ebca-072e-47ce-8604-c52958d2886c" />
